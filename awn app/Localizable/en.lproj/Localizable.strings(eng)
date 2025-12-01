@@ -1,0 +1,23 @@
+/* 
+  Localizable.strings(eng)
+  awn app
+
+  Created by aisha alh on 17/06/1447 AH.
+  
+*/
+"sign_in_title" = "Sign in to your Account";
+"sign_in_subtitle" = "To stay updated with your patient’s safety and medications";
+"sign_in_with_apple" = "Please sign in with Apple";
+"skip_for_now" = "Skip for now";
+
+"home_greeting" = "Hello Maram";
+"home_add_location" = "Add Patient Location";
+"home_location_desc" = "To add the patient's location and set a safe zone, please add the location and connect it to the watch.";
+
+"home_add_medicines" = "Add Patient Medicines";
+"home_medicines_desc" = "Add the patient’s medicines and enable notifications to track doses.";
+"home_button_add_medicines" = "Add Medicines";
+
+"tab_home" = "Home";
+"tab_location" = "Location";
+"tab_medicines" = "Medicines";

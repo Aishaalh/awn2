@@ -1,0 +1,24 @@
+/* 
+  Localizable.strings
+  awn app
+
+  Created by aisha alh on 17/06/1447 AH.
+  
+*/
+"sign_in_title" = "تسجيل الدخول إلى حسابك";
+"sign_in_subtitle" = "للبقاء على اطلاع بسلامة المريض وأدويته";
+"sign_in_with_apple" = "يرجى تسجيل الدخول باستخدام Apple";
+"skip_for_now" = "تخطي الآن";
+
+"home_greeting" = "أهلا مرام";
+"home_add_location" = "إضافة موقع المريض";
+"home_location_desc" = "لتتمكن من إضافة موقع المريض وتحديد منطقة الأمان يرجى إضافة الموقع وربطه بالساعة.";
+
+"home_add_medicines" = "إضافة أدوية المريض";
+"home_medicines_desc" = "قم بإضافة أدوية المريض وتفعيل الإشعارات لمتابعة الجرعات.";
+"home_button_add_medicines" = "إضافة الأدوية";
+
+"tab_home" = "الرئيسية";
+"tab_location" = "الموقع";
+"tab_medicines" = "الأدوية";
+
